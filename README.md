@@ -26,31 +26,31 @@ I am Vraj, a full stack software developer from Nadiad, Gujarat. I take an idea 
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://pdfmanipulator.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pdf-dark.webp"><img src="./assets/pdf-light.webp" alt="PDF Manipulator: Edits, signs, merges and converts PDFs without uploading them" width="100%"></picture></a><br>
-<a href="https://pdfmanipulator.vercel.app"><b>Open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/VrajVyas11/PDF-Manipulator">Code</a> &nbsp; <a href="https://github.com/VrajVyas11/PDF-Manipulator/stargazers"><img src="https://img.shields.io/github/stars/VrajVyas11/PDF-Manipulator?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
+<a href="https://pdfmanipulator.vercel.app"><b>Open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/VrajVyas11/PDF-Manipulator">Code</a> &nbsp; <a href="https://github.com/VrajVyas11/PDF-Manipulator"><img src="https://img.shields.io/github/stars/VrajVyas11/PDF-Manipulator?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://ai-mangareader.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/manga-dark.webp"><img src="./assets/manga-light.webp" alt="AI Manga Reader: Translates manga pages and reads them aloud" width="100%"></picture></a><br>
-<a href="https://ai-mangareader.vercel.app/"><b>Open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/AI-Manga-Readers/AI_Manga_Reader">Code</a> &nbsp; <a href="https://github.com/AI-Manga-Readers/AI_Manga_Reader/stargazers"><img src="https://img.shields.io/github/stars/AI-Manga-Readers/AI_Manga_Reader?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
+<a href="https://ai-mangareader.vercel.app/"><b>Open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/AI-Manga-Readers/AI_Manga_Reader">Code</a> &nbsp; <a href="https://github.com/AI-Manga-Readers/AI_Manga_Reader"><img src="https://img.shields.io/github/stars/AI-Manga-Readers/AI_Manga_Reader?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://chesstheory.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chess-dark.webp"><img src="./assets/chess-light.webp" alt="Chess Theory: Teaches chess openings and reviews your own games" width="100%"></picture></a><br>
-<a href="https://chesstheory.vercel.app"><b>Open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/VrajVyas11/ChessTheory">Code</a> &nbsp; <a href="https://github.com/VrajVyas11/ChessTheory/stargazers"><img src="https://img.shields.io/github/stars/VrajVyas11/ChessTheory?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
+<a href="https://chesstheory.vercel.app"><b>Open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/VrajVyas11/ChessTheory">Code</a> &nbsp; <a href="https://github.com/VrajVyas11/ChessTheory"><img src="https://img.shields.io/github/stars/VrajVyas11/ChessTheory?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://www.npmjs.com/package/multilingual-purejs-ocr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ocr-dark.webp"><img src="./assets/ocr-light.webp" alt="multilingual-purejs-ocr: An npm package that reads text in images, without Python" width="100%"></picture></a><br>
-<a href="https://www.npmjs.com/package/multilingual-purejs-ocr"><b>View it on npm</b></a> &nbsp;·&nbsp; <a href="https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR">Code</a> &nbsp; <a href="https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR/stargazers"><img src="https://img.shields.io/github/stars/VrajVyas11/Multilingual_PureJS_Based_OCR?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
+<a href="https://www.npmjs.com/package/multilingual-purejs-ocr"><b>View it on npm</b></a> &nbsp;·&nbsp; <a href="https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR">Code</a> &nbsp; <a href="https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR"><img src="https://img.shields.io/github/stars/VrajVyas11/Multilingual_PureJS_Based_OCR?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://github.com/VrajVyas11/AI_Calories_Tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/calories-dark.webp"><img src="./assets/calories-light.webp" alt="AI Calories Tracker: Turns a photo of your meal into calories and nutrients" width="100%"></picture></a><br>
-<a href="https://github.com/VrajVyas11/AI_Calories_Tracker">Code</a> &nbsp; <a href="https://github.com/VrajVyas11/AI_Calories_Tracker/stargazers"><img src="https://img.shields.io/github/stars/VrajVyas11/AI_Calories_Tracker?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
+<a href="https://github.com/VrajVyas11/AI_Calories_Tracker">Code</a> &nbsp; <a href="https://github.com/VrajVyas11/AI_Calories_Tracker"><img src="https://img.shields.io/github/stars/VrajVyas11/AI_Calories_Tracker?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://react-windows-11.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/windows-dark.webp"><img src="./assets/windows-light.webp" alt="Windows 11 in React: A working Windows desktop in the browser" width="100%"></picture></a><br>
-<a href="https://react-windows-11.vercel.app/"><b>Open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/VrajVyas11/React_Windows_11">Code</a> &nbsp; <a href="https://github.com/VrajVyas11/React_Windows_11/stargazers"><img src="https://img.shields.io/github/stars/VrajVyas11/React_Windows_11?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
+<a href="https://react-windows-11.vercel.app/"><b>Open the app</b></a> &nbsp;·&nbsp; <a href="https://github.com/VrajVyas11/React_Windows_11">Code</a> &nbsp; <a href="https://github.com/VrajVyas11/React_Windows_11"><img src="https://img.shields.io/github/stars/VrajVyas11/React_Windows_11?style=flat-square&label=stars&labelColor=3b424f&color=b97a08" alt="Stars" align="absmiddle"></a>
 </td>
 </tr>
 </table>
